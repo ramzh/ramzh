@@ -105,3 +105,20 @@ profile = {
 - High Achievement Scholarship — awarded for maintaining top grades throughout the degree
 - Invited presenter at the British Conference of Undergraduate Research (2020 & 2021)
 - Member of the AI & Internet of Things Society
+
+---
+
+## Homelab
+
+I run a self-hosted home server as a personal project — a Debian Linux machine managing **~30 Docker containers** across a **89TB storage pool**, serving media, automation, and monitoring workloads.
+
+A practical sandbox for infrastructure skills outside of work:
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+
+Things I've picked up running it: container orchestration, reverse proxying, observability pipelines, network configuration, and writing automation scripts for backups, health checks, and maintenance.
